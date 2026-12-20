@@ -1,0 +1,46 @@
+# Proprietary firmwares, flash dumps, audio prompts, and disassembly
+*.bin
+*.ufw
+*.ota
+*.boot
+*.mp3
+*.wts
+*.idx
+*.elf
+*.hex
+*.apk
+*.pdf
+*.o
+*.a
+documentation.txt
+fr_app_disasm.txt
+
+# Local backups and extracted artifacts
+local_backups/
+dump_origin/
+tones_*/
+usb_key_backup/
+out_silent/
+
+# Third-party checkouts and generated patch outputs
+jl-uboot-tool/
+pi32v2-isa/
+pi32v2_patch/output/
+pi32v2_patch/build-*/
+
+# Python caches
+__pycache__/
+*.pyc
+.venv/
+
+# Android / Gradle build outputs and local config
+android_app/.gradle/
+android_app/.kotlin/
+android_app/build/
+android_app/app/build/
+android_app/local.properties
+*.iml
+
+# OS / editor metadata
+.DS_Store
+*~
